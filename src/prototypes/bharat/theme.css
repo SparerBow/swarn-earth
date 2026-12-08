@@ -1,0 +1,562 @@
+/* BHARAT DESIGN SYSTEM */
+
+.bharat-page {
+  --b-navy: #081522;
+  --b-saffron: #D88C36;
+  --b-ivory: #F2F0EA;
+  --b-steel: #294A60;
+  --b-silver: #B7C1C8;
+
+  background: var(--b-navy);
+  color: var(--b-ivory);
+  font-family: "Manrope", Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.bharat-page h1,
+.bharat-page h2,
+.bharat-page h3 {
+  font-family: "Manrope", Arial, sans-serif;
+}
+
+.bharat-page em {
+  font-style: normal;
+  color: var(--b-saffron);
+}
+
+/* TOP BAR */
+
+.bharat-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 6%;
+  background: #050D15;
+  color: var(--b-silver);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.bharat-topbar a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* NAVIGATION */
+
+.bharat-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 22px 6%;
+  border-bottom: 1px solid #FFFFFF20;
+}
+
+.bharat-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.bharat-logo {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: var(--b-saffron);
+  color: var(--b-navy);
+  font-weight: 800;
+  font-size: 20px;
+}
+
+.bharat-brand h2 {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.bharat-brand span {
+  font-size: 9px;
+  color: var(--b-silver);
+}
+
+.bharat-navbar nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  font-size: 13px;
+}
+
+.bharat-navbar nav a:hover {
+  color: var(--b-saffron);
+}
+
+.bharat-nav-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 20px;
+  border: 1px solid var(--b-saffron);
+  color: var(--b-saffron);
+  font-size: 12px;
+}
+
+/* HERO */
+
+.bharat-hero {
+  position: relative;
+  min-height: 78vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 85px 8%;
+}
+
+.bharat-hero-image {
+  position: absolute;
+  inset: 0;
+  background: url("/images/cover/bharat.webp")
+    center / cover no-repeat;
+}
+
+.bharat-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #081522 0%,
+    #081522E8 30%,
+    #08152280 65%,
+    #08152220 100%
+  );
+}
+
+.bharat-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+  animation: bharat-enter 0.8s ease both;
+}
+
+@keyframes bharat-enter {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bharat-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--b-saffron);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.bharat-label span {
+  width: 35px;
+  height: 2px;
+  background: var(--b-saffron);
+}
+
+.bharat-hero h1 {
+  font-size: clamp(48px, 7.5vw, 115px);
+  line-height: 0.98;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  margin: 30px 0;
+}
+
+.bharat-hero p {
+  max-width: 490px;
+  color: var(--b-silver);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.bharat-primary-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--b-saffron);
+  color: var(--b-navy);
+  padding: 17px 25px;
+  margin-top: 30px;
+  font-size: 13px;
+  font-weight: 800;
+  transition: background 0.3s ease;
+}
+
+.bharat-primary-button:hover {
+  background: var(--b-ivory);
+}
+
+.bharat-hero-index {
+  position: absolute;
+  right: 6%;
+  bottom: 30px;
+  color: var(--b-ivory);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* STATISTICS */
+
+.bharat-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 35px 6%;
+  background: var(--b-steel);
+}
+
+.bharat-stats > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 10px;
+}
+
+.bharat-stats > div:not(:last-child) {
+  border-right: 1px solid #FFFFFF30;
+}
+
+.bharat-stats strong {
+  font-size: clamp(35px, 5vw, 65px);
+  color: var(--b-saffron);
+  font-weight: 800;
+}
+
+.bharat-stats span {
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+/* ABOUT */
+
+.bharat-about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+  padding: 100px 8%;
+  background: var(--b-ivory);
+  color: var(--b-navy);
+}
+
+.bharat-about h2,
+.bharat-services h2,
+.bharat-project-copy h2,
+.bharat-contact h2 {
+  font-size: clamp(36px, 4.5vw, 70px);
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -2px;
+  margin: 25px 0;
+}
+
+.bharat-about-copy p {
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 20px;
+  color: #40515E;
+}
+
+.bharat-about-copy a {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 13px;
+  font-weight: 800;
+  border-bottom: 2px solid var(--b-saffron);
+  padding-bottom: 10px;
+}
+
+/* SERVICES */
+
+.bharat-services {
+  padding: 90px 8%;
+  background: var(--b-navy);
+}
+
+.bharat-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 45px;
+}
+
+.bharat-service-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 270px;
+  padding: 30px;
+  background: #102536;
+  border: 1px solid #FFFFFF15;
+  transition: transform 0.3s ease,
+              border-color 0.3s ease;
+}
+
+.bharat-service-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--b-saffron);
+}
+
+.bharat-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--b-saffron);
+}
+
+.bharat-card-top span {
+  font-size: 13px;
+}
+
+.bharat-service-card h3 {
+  font-size: 23px;
+  font-weight: 700;
+  margin: 25px 0 12px;
+}
+
+.bharat-service-card p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--b-silver);
+  margin-bottom: 20px;
+}
+
+.bharat-service-card a {
+  align-self: flex-end;
+  margin-top: auto;
+  color: var(--b-saffron);
+}
+
+.bharat-service-cta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 25px;
+  padding: 35px;
+  background: var(--b-saffron);
+  color: var(--b-navy);
+}
+
+.bharat-service-cta h3 {
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.bharat-service-cta a {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* CAPABILITIES */
+
+.bharat-projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--b-steel);
+}
+
+.bharat-project-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  object-fit: cover;
+}
+
+.bharat-project-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 65px 10%;
+}
+
+.bharat-project-copy p {
+  color: var(--b-silver);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* CONTACT */
+
+.bharat-contact {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 50px;
+  padding: 85px 8%;
+  background: var(--b-saffron);
+  color: var(--b-navy);
+}
+
+.bharat-contact .bharat-label {
+  color: var(--b-navy);
+}
+
+.bharat-contact .bharat-label span {
+  background: var(--b-navy);
+}
+
+.bharat-contact-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.bharat-contact-info p,
+.bharat-contact-info a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.bharat-contact-button {
+  background: var(--b-navy);
+  color: var(--b-ivory);
+  padding: 18px 25px;
+  font-weight: 700;
+}
+
+/* FOOTER */
+
+.bharat-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 45px 6%;
+  background: #050D15;
+}
+
+.bharat-footer h2 {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--b-saffron);
+}
+
+.bharat-footer p {
+  font-size: 11px;
+  color: var(--b-silver);
+}
+
+.bharat-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 12px;
+}
+
+/* RESPONSIVENESS */
+
+@media (max-width: 1000px) {
+  .bharat-service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .bharat-navbar nav {
+    order: 3;
+    width: 100%;
+    gap: 18px;
+  }
+
+  .bharat-topbar > span {
+    display: none;
+  }
+
+  .bharat-hero {
+    min-height: 75vh;
+    padding: 65px 5%;
+  }
+
+  .bharat-hero-overlay {
+    background: #081522C9;
+  }
+
+  .bharat-hero h1 {
+    font-size: clamp(40px, 10vw, 75px);
+  }
+
+  .bharat-hero-index {
+    display: none;
+  }
+
+  .bharat-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bharat-stats > div {
+    border: none !important;
+  }
+
+  .bharat-about,
+  .bharat-projects,
+  .bharat-contact {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .bharat-about,
+  .bharat-services,
+  .bharat-contact {
+    padding: 60px 5%;
+  }
+
+  .bharat-project-image img {
+    min-height: 260px;
+    max-height: 400px;
+  }
+
+  .bharat-project-copy {
+    padding: 45px 5%;
+  }
+
+  .bharat-service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bharat-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bharat-hero-content {
+    animation: none;
+  }
+
+  .bharat-service-card {
+    transition: none;
+  }
+
+  .bharat-service-card:hover {
+    transform: none;
+  }
+}

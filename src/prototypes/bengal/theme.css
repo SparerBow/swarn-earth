@@ -1,0 +1,537 @@
+/* BENGAL DESIGN SYSTEM */
+
+.bengal-page {
+  --bg-cream: #F3E7D3;
+  --bg-terracotta: #A7472B;
+  --bg-maroon: #641E26;
+  --bg-gold: #B89A62;
+  --bg-green: #314B3D;
+
+  background: var(--bg-cream);
+  color: var(--bg-maroon);
+  font-family: "Manrope", Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.bengal-page h1,
+.bengal-page h2,
+.bengal-page h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600;
+}
+
+.bengal-page em {
+  font-weight: 400;
+  color: var(--bg-terracotta);
+}
+
+/* TOP BAR */
+
+.bengal-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 6%;
+  gap: 15px;
+  background: var(--bg-maroon);
+  color: var(--bg-cream);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.bengal-topbar a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* NAVIGATION */
+
+.bengal-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 25px 6%;
+  border-bottom: 1px solid #B89A6270;
+}
+
+.bengal-brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.bengal-logo {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--bg-terracotta);
+  transform: rotate(45deg);
+  font-family: Georgia, serif;
+  font-size: 19px;
+  color: var(--bg-maroon);
+}
+
+.bengal-brand h2 {
+  font-size: 32px;
+  line-height: 1;
+}
+
+.bengal-brand p {
+  font-size: 10px;
+  margin-top: 6px;
+}
+
+.bengal-navbar nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  font-size: 13px;
+}
+
+.bengal-navbar nav a:hover {
+  color: var(--bg-terracotta);
+}
+
+.bengal-nav-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--bg-terracotta);
+  padding: 13px 20px;
+  font-size: 12px;
+}
+
+/* HERO */
+
+.bengal-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+  padding: 70px 7%;
+  min-height: 75vh;
+}
+
+.bengal-hero-copy {
+  animation: bengal-reveal 0.8s ease both;
+}
+
+@keyframes bengal-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bengal-label {
+  color: var(--bg-terracotta);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.bengal-bangla {
+  display: block;
+  font-family: "Noto Sans Bengali", sans-serif;
+  font-size: 19px;
+  color: var(--bg-green);
+  margin-top: 22px;
+}
+
+.bengal-hero h1 {
+  font-size: clamp(50px, 6.3vw, 100px);
+  line-height: 0.98;
+  margin: 25px 0;
+}
+
+.bengal-hero p {
+  max-width: 480px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #695448;
+}
+
+.bengal-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 17px 25px;
+  margin-top: 28px;
+  background: var(--bg-maroon);
+  color: var(--bg-cream);
+  font-size: 12px;
+  font-weight: 700;
+  transition: background 0.3s ease;
+}
+
+.bengal-button:hover {
+  background: var(--bg-terracotta);
+}
+
+.bengal-hero-note {
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 30px;
+  color: var(--bg-green);
+}
+
+.bengal-hero-visual {
+  padding: 12px;
+  border: 1px solid var(--bg-terracotta);
+  background: #E5D1B3;
+}
+
+.bengal-hero-visual img {
+  width: 100%;
+  height: clamp(340px, 43vw, 620px);
+  object-fit: cover;
+}
+
+.bengal-image-caption {
+  padding: 14px 5px 4px;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  font-style: italic;
+  text-align: center;
+}
+
+/* DECORATIVE TERRACOTTA BORDER */
+
+.bengal-divider {
+  height: 24px;
+  border-block: 3px solid var(--bg-terracotta);
+  background:
+    repeating-conic-gradient(
+      var(--bg-terracotta) 0% 25%,
+      var(--bg-cream) 0% 50%
+    ) 0 0 / 20px 20px;
+}
+
+/* ABOUT */
+
+.bengal-about {
+  padding: 90px 9%;
+  text-align: center;
+}
+
+.bengal-about h2,
+.bengal-services h2,
+.bengal-projects h2,
+.bengal-contact h2 {
+  font-size: clamp(42px, 5.5vw, 78px);
+  line-height: 1.05;
+  margin: 25px 0;
+}
+
+.bengal-about-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: center;
+  gap: 60px;
+  margin-top: 50px;
+}
+
+.bengal-year {
+  display: flex;
+  flex-direction: column;
+  padding: 35px;
+  border: 1px solid var(--bg-gold);
+}
+
+.bengal-year strong {
+  font-family: Georgia, serif;
+  font-size: clamp(65px, 9vw, 125px);
+  font-weight: 400;
+  color: var(--bg-terracotta);
+}
+
+.bengal-year span {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.bengal-about-copy {
+  text-align: left;
+}
+
+.bengal-about-copy p {
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 20px;
+  color: #695448;
+}
+
+.bengal-about-copy blockquote {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 23px;
+  padding-left: 20px;
+  border-left: 3px solid var(--bg-terracotta);
+}
+
+/* SERVICES */
+
+.bengal-services {
+  padding: 85px 8%;
+  background: var(--bg-maroon);
+  color: var(--bg-cream);
+}
+
+.bengal-services .bengal-label,
+.bengal-services h2 em {
+  color: #D7B77B;
+}
+
+.bengal-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 45px;
+}
+
+.bengal-service-card {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  min-height: 275px;
+  background: #752B32;
+  border: 1px solid #B89A6260;
+  transition: transform 0.3s ease;
+}
+
+.bengal-service-card:hover {
+  transform: translateY(-5px);
+}
+
+.bengal-service-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #D7B77B;
+  font-size: 12px;
+}
+
+.bengal-service-card h3 {
+  font-size: 32px;
+  line-height: 1.1;
+  margin: 25px 0 12px;
+}
+
+.bengal-service-card p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #E7D5BF;
+  margin-bottom: 20px;
+}
+
+.bengal-service-card a,
+.bengal-service-feature a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  font-size: 12px;
+  color: #D7B77B;
+}
+
+.bengal-service-feature {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 25px;
+  padding: 35px;
+  background: var(--bg-terracotta);
+  border: 1px solid var(--bg-gold);
+}
+
+.bengal-service-feature span {
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.bengal-service-feature h3 {
+  font-size: 46px;
+  line-height: 1;
+}
+
+/* CAPABILITIES */
+
+.bengal-projects {
+  padding: 90px 8%;
+}
+
+.bengal-project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.bengal-project-grid article {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 30px;
+  border-top: 3px solid var(--bg-terracotta);
+  background: #EAD9BE;
+}
+
+.bengal-project-grid span {
+  font-size: 12px;
+  color: var(--bg-terracotta);
+}
+
+.bengal-project-grid h3 {
+  font-size: 34px;
+}
+
+.bengal-project-grid p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #695448;
+}
+
+.bengal-project-grid a {
+  align-self: flex-end;
+  margin-top: auto;
+  color: var(--bg-terracotta);
+}
+
+/* CONTACT */
+
+.bengal-contact {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 50px;
+  padding: 80px 8%;
+  background: var(--bg-green);
+  color: var(--bg-cream);
+}
+
+.bengal-contact .bengal-label,
+.bengal-contact h2 em {
+  color: #D7B77B;
+}
+
+.bengal-contact-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.bengal-contact-info p,
+.bengal-contact-info a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.bengal-contact .bengal-button {
+  background: var(--bg-cream);
+  color: var(--bg-maroon);
+}
+
+/* FOOTER */
+
+.bengal-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 40px 6%;
+  background: #42151B;
+  color: var(--bg-cream);
+}
+
+.bengal-footer h2 {
+  font-size: 32px;
+  color: #D7B77B;
+}
+
+.bengal-footer p {
+  font-size: 11px;
+}
+
+.bengal-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-size: 12px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+  .bengal-service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .bengal-topbar > span {
+    display: none;
+  }
+
+  .bengal-navbar nav {
+    order: 3;
+    width: 100%;
+    gap: 15px;
+  }
+
+  .bengal-hero,
+  .bengal-about-grid,
+  .bengal-contact {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .bengal-hero,
+  .bengal-about,
+  .bengal-services,
+  .bengal-projects,
+  .bengal-contact {
+    padding: 55px 5%;
+  }
+
+  .bengal-service-grid,
+  .bengal-project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bengal-hero h1 {
+    font-size: clamp(45px, 10vw, 75px);
+  }
+
+  .bengal-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bengal-hero-copy {
+    animation: none;
+  }
+
+  .bengal-service-card {
+    transition: none;
+  }
+
+  .bengal-service-card:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,645 @@
+/* ========================================
+   SWARN EARTH - COVER PAGE
+======================================== */
+
+.cover-page {
+  --gold: #C6A15B;
+  --ivory: #F8F1E5;
+  --dark: #141916;
+  --emerald: #132D27;
+
+  position: relative;
+  min-height: 100vh;
+  background: var(--dark);
+  overflow: hidden;
+}
+
+/* ========================================
+   NAVIGATION BAR
+======================================== */
+
+.cover-navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 20;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 24px 6%;
+  border-bottom: 1px solid #c6a15b30;
+}
+
+/* BRAND LOGO */
+
+.cover-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-emblem {
+  width: 48px;
+  height: 48px;
+
+  border: 1px solid var(--gold);
+
+  display: grid;
+  place-items: center;
+
+  color: var(--gold);
+  font-family: var(--font-heading);
+  font-size: 25px;
+
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-size: 30px;
+  line-height: 1;
+  color: var(--ivory);
+}
+
+.brand-tagline {
+  color: var(--gold);
+  font-size: 10px;
+  margin-top: 6px;
+}
+
+/* NAVIGATION LINKS */
+
+.cover-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+
+  font-size: 13px;
+}
+
+.cover-nav-links a {
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+/* Extra spacing only for Design Concepts */
+
+.cover-nav-links a[href="#concepts"] {
+  word-spacing: 2px;
+}
+
+.cover-nav-links a:hover {
+  color: var(--gold);
+}
+
+/* NAVIGATION BUTTON */
+
+.cover-nav-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border: 1px solid var(--gold);
+
+  padding: 12px 20px;
+
+  font-size: 12px;
+  color: var(--gold);
+  white-space: nowrap;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.cover-nav-button:hover {
+  background: var(--gold);
+  color: var(--dark);
+}
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.cover-hero {
+  position: relative;
+  min-height: 100svh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 160px 6% 110px;
+
+  background-color: var(--emerald);
+
+  background-image:
+    url("/images/cover/background.webp"),
+    radial-gradient(
+      ellipse at center,
+      #344b37,
+      #132D27,
+      #141916
+    );
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* HERO OVERLAY */
+
+.cover-hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    180deg,
+    rgba(10, 20, 16, 0.55),
+    rgba(10, 20, 16, 0.15),
+    #141916
+  );
+
+  pointer-events: none;
+}
+
+/* ========================================
+   INDIAN GEOMETRIC PATTERN
+======================================== */
+
+.hero-pattern {
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    repeating-conic-gradient(
+      from 45deg,
+      #c6a15b08 0deg 90deg,
+      transparent 90deg 180deg
+    );
+
+  background-size: 80px 80px;
+
+  pointer-events: none;
+}
+
+/* ========================================
+   DECORATIVE ARCH
+======================================== */
+
+.hero-ornament {
+  position: absolute;
+
+  width: 85%;
+  max-width: 1150px;
+  height: 85%;
+
+  bottom: 0;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  border: 1px solid #c6a15b25;
+  border-bottom: none;
+
+  border-radius: 50% 50% 0 0 / 35% 35% 0 0;
+
+  pointer-events: none;
+}
+
+.hero-ornament::before {
+  content: "";
+
+  position: absolute;
+  inset: 15px;
+
+  border: 1px solid #c6a15b15;
+  border-bottom: none;
+
+  border-radius: inherit;
+}
+
+/* ========================================
+   HERO CONTENT
+======================================== */
+
+.cover-hero-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 1100px;
+
+  text-align: center;
+}
+
+/* HERO EYEBROW */
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+  color: var(--gold);
+
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+.hero-eyebrow span {
+  width: 40px;
+  height: 1px;
+  background: var(--gold);
+}
+
+/* HERO HEADING */
+
+.cover-hero h1 {
+  font-family: var(--font-heading);
+
+  font-size: clamp(60px, 9vw, 130px);
+  font-weight: 500;
+  line-height: 0.95;
+
+  color: var(--ivory);
+
+  margin: 35px 0;
+}
+
+.cover-hero h1 em {
+  color: var(--gold);
+  font-weight: 400;
+}
+
+/* HERO DESCRIPTION */
+
+.cover-hero p {
+  max-width: 600px;
+
+  margin: 0 auto;
+
+  color: #E4DED3;
+
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* ========================================
+   HERO PRIMARY BUTTON
+======================================== */
+
+.hero-primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 18px;
+
+  margin-top: 35px;
+  padding: 17px 30px;
+
+  background: var(--gold);
+  color: var(--dark);
+
+  font-size: 13px;
+  font-weight: 700;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.hero-primary-button:hover {
+  background: var(--ivory);
+  transform: translateY(-4px);
+}
+
+/* ========================================
+   SCROLL INDICATOR
+======================================== */
+
+.hero-scroll {
+  position: absolute;
+  z-index: 3;
+
+  bottom: 30px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 10px;
+
+  color: var(--gold);
+
+  font-size: 9px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+/* ========================================
+   PROTOTYPE SECTION
+======================================== */
+
+.prototype-section {
+  padding: 100px 6%;
+  background: var(--dark);
+}
+
+.prototype-section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-eyebrow {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: var(--gold);
+}
+
+.prototype-section-heading h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(40px, 5vw, 70px);
+  color: var(--ivory);
+  margin: 18px 0;
+}
+
+.prototype-section-heading p {
+  color: #aaa99e;
+  font-size: 14px;
+}
+
+/* ========================================
+   PROTOTYPE GRID
+======================================== */
+
+.prototype-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.prototype-card {
+  position: relative;
+
+  display: block;
+  min-height: 440px;
+
+  overflow: hidden;
+  border: 1px solid var(--gold);
+
+  background: #24342d;
+
+  transition: transform 0.3s ease;
+}
+
+.prototype-card:hover {
+  transform: translateY(-5px);
+}
+
+/* INDIVIDUAL PROTOTYPE COLOURS */
+
+.prototype-card.heritage {
+  background-color: #645338;
+}
+
+.prototype-card.bharat {
+  background-color: #142b40;
+}
+
+.prototype-card.bengal {
+  background-color: #713e2c;
+}
+
+.prototype-card.signature {
+  background-color: #123D76;
+}
+
+/* PROTOTYPE IMAGE */
+
+.prototype-image {
+  position: absolute;
+  inset: 0;
+
+  background-position: center;
+  background-size: cover;
+
+  transition: transform 0.6s ease;
+}
+
+.prototype-card:hover .prototype-image {
+  transform: scale(1.08);
+}
+
+/* PROTOTYPE OVERLAY */
+
+.prototype-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    transparent 10%,
+    rgba(0, 0, 0, 0.35) 40%,
+    rgba(0, 0, 0, 0.95)
+  );
+}
+
+.prototype-number {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  font-size: 13px;
+  color: var(--ivory);
+}
+
+/* PROTOTYPE CONTENT */
+
+.prototype-content {
+  position: absolute;
+  bottom: 0;
+
+  padding: 25px;
+  width: 100%;
+}
+
+.prototype-subtitle {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: var(--gold);
+}
+
+.prototype-content h3 {
+  font-family: var(--font-heading);
+  font-size: 34px;
+  color: var(--ivory);
+
+  margin: 10px 0;
+}
+
+.prototype-content p {
+  font-size: 13px;
+  color: #dddddd;
+  line-height: 1.7;
+}
+
+.prototype-action {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-top: 1px solid #ffffff30;
+
+  padding-top: 18px;
+  margin-top: 22px;
+
+  font-size: 12px;
+  color: var(--gold);
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.cover-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 25px;
+
+  border-top: 1px solid #c6a15b30;
+  padding: 35px 6%;
+
+  color: #aaa99e;
+  font-size: 11px;
+}
+
+.cover-footer h3 {
+  font-family: var(--font-heading);
+  color: var(--gold);
+  font-size: 28px;
+}
+
+.cover-footer p {
+  margin-top: 5px;
+}
+
+.footer-center {
+  color: var(--gold);
+  letter-spacing: 2px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - TABLETS
+======================================== */
+
+@media (max-width: 1100px) {
+
+  .prototype-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+
+  .cover-navbar {
+    padding: 18px 5%;
+  }
+
+  .cover-nav-links,
+  .cover-nav-button {
+    display: none;
+  }
+
+  .cover-hero {
+    padding: 130px 5% 100px;
+  }
+
+  .hero-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+    gap: 8px;
+  }
+
+  .hero-eyebrow span {
+    width: 15px;
+  }
+
+  .cover-hero h1 {
+    font-size: clamp(45px, 11vw, 75px);
+    margin: 25px 0;
+  }
+
+  .cover-hero p {
+    font-size: 14px;
+  }
+
+  .hero-ornament {
+    width: 95%;
+  }
+
+  .hero-primary-button {
+    padding: 15px 22px;
+    font-size: 12px;
+  }
+
+  .prototype-section {
+    padding: 65px 5%;
+  }
+
+  .prototype-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prototype-card {
+    min-height: 380px;
+  }
+
+  .cover-footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+}
+
+/* ========================================
+   ACCESSIBILITY - REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .prototype-card,
+  .prototype-image,
+  .hero-primary-button,
+  .cover-nav-button,
+  .cover-nav-links a {
+    transition: none;
+  }
+
+  .prototype-card:hover,
+  .prototype-card:hover .prototype-image,
+  .hero-primary-button:hover {
+    transform: none;
+  }
+
+}
